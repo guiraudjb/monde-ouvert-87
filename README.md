@@ -2,8 +2,6 @@
 
 Données allégées du jeu [monde-ouvert](https://github.com/guiraudjb/monde-ouvert). Rien à ouvrir ici directement : le jeu est sur <https://guiraudjb.github.io/monde-ouvert/>.
 
-Pour l'instant : relief et photo seulement. Le détail (bâtiments, routes, arbres) suivra.
-
 - `socle/` : relief à 20 m et photo à 4 m, partout. `dalles/` : 1 km² détaillé (rivage, villes, bourgs, monuments). `secteurs/` : lieux, eau, ponts par carrés de 20 km.
 - `*.paquet` : gzip ; format décrit dans `js/sources.js` du dépôt central.
 
